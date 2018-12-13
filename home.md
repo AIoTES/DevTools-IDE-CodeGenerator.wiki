@@ -1,0 +1,1 @@
+Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or platform-specific interfaces or any text based files.
