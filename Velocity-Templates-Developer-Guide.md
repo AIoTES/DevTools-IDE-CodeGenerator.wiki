@@ -3,13 +3,18 @@ First, the developer must have knowledge of Velocity Template Language, provided
 
 http://velocity.apache.org/engine/1.7/user-guide.html
 The template developer has access to the aspects of ontology  under following tags:
-*  variable in XML: to access to a `Map<String,Variable>` of `Variable` given into XML file  must use $variable
+*  Variable: to access to a `Map<String,Variable>` of `Variable` given into XML file  must use $variable
+Examples:
 
 to get a variable name `$variable.get("varname").getName()`
 
-to get a variable value `$variable.get("varname").getDefaultValue()`
+to get a variable default value `$variable.get("varname").getDefaultValue()`
 
-*  variables: to access to a Java `List<OWLClass>` must use $variables
+*  Classes: to access to a Java `List<OWLClass>` must use $classes
+
+Examples:
+
+to get name of OWLClass `$class.getIRI().getShortForm()`
 
 
 *  ontology: to access to a list of all ontolgies in the current project
