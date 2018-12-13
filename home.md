@@ -15,4 +15,5 @@ The template system is composed of :
 *  Xml File/s
 
 *Velocity Macro*  Are files writen following Velocity Template Language (VTL) structure.
+
 *Xml File/s* Files containing a schema to set up the basic configuration to the plugin
