@@ -1,2 +1,6 @@
 Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or platform-specific interfaces or any text based files. 
 The user just need to provide a XML file to set basic configuration, and set the output directory to generated code
+
+**XML file**
+
+XML has a defined structure, which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable for the complement.The XML file refers to xsd schema who validate the xml document  and provide all components to build consistent XML file. The xsd is builded according all of OWLAPI  provide to acces in ontology
