@@ -12,12 +12,12 @@ The template developer has access to the aspects of ontology  under following ta
 *  Instances: to access to `Set<OWLNamedIndividual>` of instances of each class into each ontology in project: $instances
 * Object Properties:  to  access to `Set< NodeSet<OWLNamedIndividual> >` of  object property values for each class individual : $propertyValues
 
-Examples:
-
-Examples:
+Examples
 
 to get name of OWLClass `$class.getIRI().getShortForm()`
 
 to get a variable name `$variable.get("varname").getName()`
 
 to get a variable default value `$variable.get("varname").getDefaultValue()`
+
+The process starts in ontologies, entering in each ontology processing each class, and for each class obtain all the instances...that way te tool go obtaining all the elements in ontology.
