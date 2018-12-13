@@ -6,14 +6,18 @@ http://velocity.apache.org/engine/1.7/user-guide.html
 The template developer has access to the aspects of ontology  under following tags:
 
 *  Variable: to access to a `Map<String,Variable>` of `Variable` given into XML file  must use $variable. The developer has access to XML variables in all moment of the process
-Examples:
-
-to get a variable name `$variable.get("varname").getName()`
-
-to get a variable default value `$variable.get("varname").getDefaultValue()`
-
 * All ontologies loaded: Tool access to a `List<OWLOntology>` : $ontologyCompleteList
 * Current ontology: To access to current `OWLOntology`: $ontology
 * Classes: to access to a Java `List<OWLClass>` must use $classes
 *  Instances: to access to `Set<OWLNamedIndividual>` of instances of each class into each ontology in project: $instances
 * Object Properties:  to  access to `Set< NodeSet<OWLNamedIndividual> >` of  object property values for each class individual : $propertyValues
+
+Examples:
+
+Examples:
+
+to get name of OWLClass `$class.getIRI().getShortForm()`
+
+to get a variable name `$variable.get("varname").getName()`
+
+to get a variable default value `$variable.get("varname").getDefaultValue()`
