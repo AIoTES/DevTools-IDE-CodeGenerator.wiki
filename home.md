@@ -15,5 +15,4 @@ The template system is composed of :
 *  Xml File/s
 
 *Velocity Macro*  Are files writen following Velocity Template Language (VTL)
- http://velocity.apache.org/engine/1.7/vtl-reference.html
->  
+http://velocity.apache.org/engine/1.7/vtl-reference.html 
