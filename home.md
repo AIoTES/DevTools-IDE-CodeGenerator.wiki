@@ -6,3 +6,10 @@ The user just need to provide a XML file to set basic configuration, and set the
 **XML file**
 
 XML has a defined structure, which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable for the complement.The XML file refers to xsd schema who validate the xml document  and provide all components to build consistent XML file. The xsd is builded according all of OWLAPI  provide to acces in ontology
+
+**Template system**
+
+The template system is composed of :
+
+*  Velocity Macros
+*  Xml File/s
