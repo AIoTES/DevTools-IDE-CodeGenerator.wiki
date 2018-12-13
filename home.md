@@ -1,3 +1,5 @@
+**Code Generator Tool**
+
 Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or platform-specific interfaces or any text based files. 
 The user just need to provide a XML file to set basic configuration, and set the output directory to generated code
 
