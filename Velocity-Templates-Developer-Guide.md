@@ -14,14 +14,12 @@ to get a variable default value `$variable.get("varname").getDefaultValue()`
 
 * All ontologies loaded: Tool access to a `List<OWLOntology>` : $ontologyCompleteList
 * Current ontology: To access to current `OWLOntology`: $ontology
-
-*  Classes: to access to a Java `List<OWLClass>` must use $classes
+* Classes: to access to a Java `List<OWLClass>` must use $classes
 
 Examples:
 
 to get name of OWLClass `$class.getIRI().getShortForm()`
 
-
-*  ontology: to access to a list of all ontolgies in the current project
-*  classes: to access to a list of class of each ontology into project
-*  instances: instances: to access to list of instances of each class into each ontology in project
+*  Instances: to access to `Set<OWLNamedIndividual>` of instances of each class into each ontology in project: $instances
+* Object Properties:  to  access to `Set< NodeSet<OWLNamedIndividual> >` of  object property values for each class individual : $propertyValues
+*
