@@ -11,5 +11,8 @@ XML has a defined structure, which provides a reliable data structure without am
 
 The template system is composed of :
 
-*  Velocity Macros
+*  Velocity Macro
 *  Xml File/s
+
+*Velocity Macro*  Are files writen following http://velocity.apache.org/engine/1.7/vtl-reference.html
+>  
