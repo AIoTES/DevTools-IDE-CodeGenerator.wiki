@@ -17,6 +17,7 @@ The XML file has an defined structure, following the next tags:
             ▪ <name>: indicate variable’s name
             ▪ <default>: indicate the default value of variable
             ▪ <required>:indicate if he variable is required or not 
+            ▪ <description>:description to variable
     • <macros>: a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros have a sub-structure too:
         ◦ <macro>
             ▪ <template>: indicate the name of template to apply
