@@ -3,21 +3,21 @@
 Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or platform-specific interfaces or any text based files. 
 The user just need to provide a XML file to set basic configuration, and set the output directory to generated code.
 
+
+**Template system**
+
 This tool work with a *template system* composed of xml file/s and velocity macro file/s. Bassically, the tool use the template system provided from the user  and according of XML and velocity files, walk over ontology and generate the code.
 
 The purpose of template system is allow to the user decide which velocity macro apply for each aspect of ontology setting up it in xml file,  can decide the extension for each output file and add extra variables if is needed 
 
+ 
 **XML file**
 
 XML has a defined structure, which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable for the complement.The XML file refers to xsd schema who validate the xml document  and provide all components to build consistent XML file. The xsd is builded according all of OWLAPI  provide to acces in ontology
 
-**Template system**
 
-The template system is composed of :
 
-*  Velocity Macro/s
-*  Xml File/s
+**Velocity Templates**  
 
-*Velocity Macro*  Are files writen following Velocity Template Language (VTL) structure.
+Are files writen following Velocity Template Language (VTL) structure.Te CodeGenerator tool read the velocity templates and.The Code Generator tool read the velocity templates and just replace the VTL code with the content of ontology
 
-*Xml File/s* Files containing a schema to set up the basic configuration to the plugin
