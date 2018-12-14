@@ -21,7 +21,7 @@ The XML file has an defined structure, following the next tags:
         ◦ <macro>
             ▪ <template>: indicate the name of template to apply
             ▪ <for>: indicate the aspect of ontology to process (class, instance,etc)
-            ▪ <output>: indicate the output directory to store generated files
-	
-	
+
+The XML can contain velocity recognizable code to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output director. For example, user can use into XML to get output file name according  OWLCLassInstance class name: `<output>${OWLCLassInstance.getIRI().getShortForm()}</output>`
+
       
