@@ -13,13 +13,13 @@ The purpose of template system is allow to the user decide which velocity macro 
  
 **XML file**
 
-XML has a defined structure, which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable for the complement.The XML file refers to xsd schema who validate the xml document  and provide all components to build consistent XML file. The xsd is builded according all of OWLAPI  provide to acces in ontology
+XML has a defined structure, which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable for the complement.The XML file refers to xsd schema who validate the xml document  and provide all components to build consistent XML file. The xsd is builded according all of OWLAPI  provide to access in ontology
 
 
 
 **Velocity Templates**  
 
-Are files writen following Velocity Template Language (VTL) structure.Te CodeGenerator tool read the velocity templates andreplace the VTL code with the content of ontology. [In this guide ](https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/protege-plugin-guide) the velocity templates developer have the information to acces to the content provided by tool
+Are files written following Velocity Template Language (VTL) structure.Te CodeGenerator tool read the velocity templates and replace the VTL code with the content of ontology. [In this guide ](https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/protege-plugin-guide) the velocity templates developer have the information to access to the content provided by tool to access into each ontology aspects
 
 **Uses**
 
