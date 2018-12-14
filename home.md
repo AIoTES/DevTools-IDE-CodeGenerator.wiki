@@ -23,4 +23,4 @@ Are files writen following Velocity Template Language (VTL) structure.Te CodeGen
 
 
 The code generator tool has a Protege Plugin to be used in Protege Ontology editor and a REST Plugin to use from web services.
-
+ [Protege Plugin guide] (https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/protege-plugin-guide)
