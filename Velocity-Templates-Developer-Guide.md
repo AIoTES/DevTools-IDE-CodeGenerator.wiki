@@ -2,11 +2,11 @@ This guide indicates the basic concepts for the speed template developer, to hel
 First, the developer must have knowledge of Velocity Template Language, provided in oficial site.
 The process starts in ontologies, entering in each ontology processing each class, and for each class obtain all the instances...that way te tool go obtaining all the elements in ontology.
 
-http://velocity.apache.org/engine/1.7/user-guide.html
+[Velocity Template Language (VTL)](http://velocity.apache.org/engine/1.7/user-guide.html) the templates developer can learn all about
 
 The template developer has access to the aspects of ontology following next list:
 
-*   $variable: To access to a `Map<String,Variable>` of `Variable` given into XML file. The developer has access to XML variables in all moment of the process
+* $variable: To access to a `Map<String,Variable>` of `Variable` given into XML file. The developer has access to XML variables in all moment of the process
 * $ontologyCompleteList: To access  to a `List<OWLOntology>` of all ontologies loaded
 * $ontology: To access to current `OWLOntology` 
 * $classes: to access to a Java `List<OWLClass>` must use 
