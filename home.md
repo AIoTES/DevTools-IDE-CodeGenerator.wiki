@@ -1,7 +1,11 @@
 **Code Generator Tool**
 
 Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or platform-specific interfaces or any text based files. 
-The user just need to provide a XML file to set basic configuration, and set the output directory to generated code
+The user just need to provide a XML file to set basic configuration, and set the output directory to generated code.
+
+This tool work with a *template system* composed of xml file/s and velocity macro file/s. Bassically, the tool use the template system provided from the user  and according of XML and velocity files, walk over ontology and generate the code.
+
+The purpose of template system is allow to the user decide which velocity macro apply for each aspect of ontology setting up it in xml file,  can decide the extension for each output file and add extra variables if is needed 
 
 **XML file**
 
@@ -11,7 +15,7 @@ XML has a defined structure, which provides a reliable data structure without am
 
 The template system is composed of :
 
-*  Velocity Macro
+*  Velocity Macro/s
 *  Xml File/s
 
 *Velocity Macro*  Are files writen following Velocity Template Language (VTL) structure.
