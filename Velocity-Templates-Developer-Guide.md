@@ -2,7 +2,7 @@ This guide indicates the basic concepts for the speed template developer, to hel
 First, the developer must have knowledge of Velocity Template Language, provided in oficial site.
 The process starts in ontologies, entering in each ontology processing each class, and for each class obtain all the instances...that way te tool go obtaining all the elements in ontology.
 
-[Velocity Template Language (VTL)](http://velocity.apache.org/engine/1.7/user-guide.html) the templates developer can learn all about
+[Velocity Template Language (VTL) documentation](http://velocity.apache.org/engine/1.7/user-guide.html) 
 
 The template developer has access to the aspects of ontology following next list:
 
