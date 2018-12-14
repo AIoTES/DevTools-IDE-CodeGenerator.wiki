@@ -21,6 +21,7 @@ XML has a defined structure, which provides a reliable data structure without am
 
 Are files writen following Velocity Template Language (VTL) structure.Te CodeGenerator tool read the velocity templates and.The Code Generator tool read the velocity templates and just replace the VTL code with the content of ontology
 
+**Uses**
 
 The code generator tool has a Protege Plugin to be used in Protege Ontology editor and a REST Plugin to use from web services.
 
