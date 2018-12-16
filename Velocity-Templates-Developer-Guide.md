@@ -6,7 +6,7 @@ The process starts in ontologies, entering in each ontology processing each clas
 
 The template developer has access to the aspects of ontology following next list:
 
-* $variable: To access to a `Map<String,Variable>` of `Variable` given into XML file. The developer has access to XML variables in all moment of the process
+* $variable: The developer has access to XML variables in all moment of the process. To access to a variables given into XML file user must use the $ symbol and the variable name, for example `$ontologyName.value` 
 * $ontologyCompleteList: To access  to a `List<OWLOntology>` of all ontologies loaded
 * $ontology: To access to current `OWLOntology` 
 * $classes: to access to a Java `List<OWLClass>` must use 
