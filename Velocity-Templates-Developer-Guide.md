@@ -6,7 +6,7 @@ The process starts in ontologies, entering in each ontology processing each clas
 
 The template developer has access to the aspects of ontology following next list:
 
-* $variable: The developer has access to XML variables in all moment of the process. To access to a variables given into XML file user must use the $ symbol and the variable name, for example `$ontologyName.value` 
+* $variable: The developer has access to XML variables in all moment of the process. To access to a variables given into XML file user must use the $ symbol and the variable name
 * $ontologyCompleteList: To access  to a `List<OWLOntology>` of all ontologies loaded
 * $ontology: To access to current `OWLOntology` 
 * $classes: to access to a Java `List<OWLClass>` must use 
@@ -17,7 +17,7 @@ Examples
 
 to get name of OWLClass `$class.getIRI().getShortForm()`
 
-to get a variable name `$variable.get("varname").getName()`
+to get a variable name `$variable.getName()`, and get the value of it `$variable.getDefaultValue()`
 
 to get a variable default value `$variable.get("varname").getDefaultValue()`
 
