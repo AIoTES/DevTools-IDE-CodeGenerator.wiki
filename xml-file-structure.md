@@ -27,8 +27,7 @@ The XML can contain velocity recognizable code to generate dynamically strings. 
 
 Here XML example with correct schema
 
-`<
-		<template-name>template1</template-name>
+`<template-name>template1</template-name>
 		<template-version>1</template-version>
 		<template-description>error</template-description>
 		<template-author>
