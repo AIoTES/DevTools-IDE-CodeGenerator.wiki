@@ -25,13 +25,9 @@ The XML file has an defined structure, following the next tags:
 
 The XML can contain velocity recognizable code to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output director. For example, user can use into XML to get output file name according  OWLCLassInstance class name: `<output>${OWLCLassInstance.getIRI().getShortForm()}</output>`
 
- Heare is an corrext XML example
+Here XML example with correct schema
 
-`<?xml version="1.0" encoding="UTF-8"?>
-<Template
-		xmlns="http://www.example.org/prueba2" 
-		xmlns:x="http://www.w3.org/2001/XMLSchema-instance" 
-		x:schemaLocation="http://www.example.org/prueba2 xsd.xsd">
+`<
 		<template-name>template1</template-name>
 		<template-version>1</template-version>
 		<template-description>error</template-description>
