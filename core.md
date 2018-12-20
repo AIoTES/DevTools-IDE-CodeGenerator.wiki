@@ -4,17 +4,14 @@ The main class of this tool is called "GenerateCode"  who is in charge to genera
 The following code explains how developer will use this dependency:
 
 `XmlParser parser = new XmlParser();
-		
-		OntologyLoader	ontologyLoader = new OntologyLoader();
-		this.parser.generateXMLCoordinator(this.templateBasePath+"complexXml.xml");
-		this.model = this.parser.getXmlCoordinatorDataModel();
-		this.genPro = new GenerateProject();
-		//set XML model to generate project 
-		this.genPro.setMainModel(this.model);
-		//set the ontology to project and recursive state
-		this.genPro.addOntology(this.ontologyLoader.loadOntology(this.ontologyBasePath+"universidad.owl"), true);
-		//set diectory path to load all template needed files
-		this.genPro.setLocalBaseLoaderPath(parser.getTemplateBasePath().getPath());
-		//System.out.println("base loader path "+parser.getTemplateBasePath());
-		//set output directory
-		this.genPro.setOutputFolder("target/completeTest/");`
+OntologyLoader	ontologyLoader = new OntologyLoader();
+this.parser.generateXMLCoordinator(this.templateBasePath+"complexXml.xml");
+this.model = this.parser.getXmlCoordinatorDataModel();
+this.genPro = new GenerateProject();
+//set XML model to generate project 
+this.genPro.setMainModel(this.model);
+//set the ontology to project and recursive state	this.genPro.addOntology(this.ontologyLoader.loadOntology(this.ontologyBasePath+"universidad.owl"), true);
+//set diectory path to load all template needed files
+this.genPro.setLocalBaseLoaderPath(parser.getTemplateBasePath().getPath());
+//set output directory
+this.genPro.setOutputFolder("target/completeTest/");`
