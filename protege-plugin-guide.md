@@ -8,6 +8,10 @@ If the given path to XML file is correct, and XL file is loaded sucessfully...th
 
 B- This table has the variables added into XML file, user can see it name,default value, description and if it is or not required. The column "default value" is editable, allowing the user to modofy the default value for each variable
 
+C- Inthis section user must put the output directory to store generated code...equals in the point "A" the tool stores the path 
+
+D- This option is to select if the tool need to process all imported ontologies recursively together the actual ontology
+
 
 After load the XML file, the tool loads automatically a table showing to user athe list of variables loaded in xml and  details  of all variables (description, default value, name and if it is required or not). The default value section of each variable is editable, user just need to perform a doble-click into default value field  to edit it.
 
