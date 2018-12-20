@@ -1,2 +1,2 @@
 The core of this tool is builded totally in Java, giving us a lot of compatibilities and uses for various operating systems. This tool uses maven to manage all dependencies and make more easy use for developers wich need import the core to his projects. 
-To use this core as dependency, 
+The main class of this tool is called "GenerateCode"  who is in charge to generate code from given template sistem, so any project which import this core as a dependency, must call this class as a main class to generate code
