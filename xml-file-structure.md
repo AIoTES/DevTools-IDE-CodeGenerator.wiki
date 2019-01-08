@@ -30,103 +30,90 @@ Here XML example with correct schema
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Template
-		xmlns="http://www.example.org/prueba2" 
+		xmlns="http://www.example.org/exampleTemplate " 
 		xmlns:x="http://www.w3.org/2001/XMLSchema-instance" 
-		x:schemaLocation="http://www.example.org/prueba2 xsd.xsd">
-		<template-name>template1</template-name>
-		<template-version>1</template-version>
-		<template-description>error</template-description>
+		x:schemaLocation="http://www.example.org/exampleTemplate schema.xsd">
+		<template-name>XMLExample</template-name>
+		<template-version>1.0</template-version>
+		<template-description>this template is an example of structure of xml coordinator file</template-description>
 		<template-author>
-			<author-name>Jhon</author-name>
-			<author-email>Smith</author-email>	
-			<author-phone>123523</author-phone>
+			<author-name>eduardo</author-name>
+			<author-email>buhid</author-email>	
 		</template-author>
+		
 			<variables>
-			<variable>
-				<name>outputBaseDir</name>
-				<default>""</default>
-				<required>false</required>
-				<description>"variable to set outout base directory"</description>	
-			</variable>
-		
-			<variable>
-				<name>cardinality</name>
-				<default>0</default>
-				<required>false</required>
-				<description>"variable to set cardinality"</description>				
-			</variable>
-			
-			<variable>
-				<name>templateCount</name>
-				<default>0</default>
-				<required>false</required>
-				<description>"variable to get template count"</description>					
-			</variable>
-		
-			
-			<variable>
-				<name>ontologyCount</name>
-				<default>0</default>
-				<required>true</required>
-				<description>"variable to set ontology count"</description>					
-			</variable>
-			
+					<variable>
+						<!-- this variable is for put into project a name of package-->
+						<name>packageName</name>
+						<default></default>
+						<!-- if required content is empty or is "false", the program interpret it to false.Otherwise, the program will interpret the containing text (true or false)-->
+						<required></required>
+						<!-- provide a description to the purpose of this variable, is not obligatory-->
+						<description>"variable to setpackage name"</description>					
+					</variable>
+				
+					<variable>
+						<name>targetOperatingSystem</name>
+						<default>windows</default>
+						<required>true</required>
+						<description>"variable to set target os"</description>						
+					</variable>
+					
 
 		</variables>
 		<macros>
+			<!--  -->
 			<macro>
+				<!-- name of velocity template file to apply -->
 				<template>classes.vm</template>
+				<!-- name of macro target (for example, this macro is for class and aplly classes.vm to any class of each ontology) -->
 				<for>class</for>
+				<!-- this tag tell to the program to create a directory called classes, into this directory will be generated a file who get the name of each class  -->
+				<!-- note: in this example the output tag don't provide a extension for resultant files...the user can set it as txt, java, etc( .../${class.getIRI().getShortForm().txt ) -->
 				<output>classes/${class.getIRI().getShortForm()}</output>
 			</macro>
+			<!-- user can create more of one macro for each ontology aspect, and use a different velocity template for each one macro -->
 			<macro>
 				<template>classes2.vm</template>
 				<for>class</for>
-				<output>classes2/${ontology.getOntologyID().getOntologyIRI().get().getShortForm().replace(".","")}</output>
+				<output>classes2/${ontology.getOntologyID().getOntologyIRI()}</output>
 				 
 			</macro>
 			
 			<macro>
 				<template>propertyValues.vm</template>
 				<for>objectProperties</for>
-				<output>propertiesValuesOut</output>
+				<!-- setting extension to output as txt -->
+				<output>propertyValuesOutputExample.txt</output>
 				
 			</macro>
+			
 			 <macro>
 				<template>enumerations.vm</template>
 				<for>enumeration</for>
-				<output>enumerationsDirectory</output>
+				<!-- setting extension to output as java -->
+				<output>enumerationsOutputExample.java</output>
 			</macro>
+			
 			<macro>
 				<template>instances.vm</template>
 				<for>instance</for>
-				<output>instancesDirectory</output>
-			</macro>
-				<macro>
-				<template>ontology.vm</template>
-				<for>ontology</for>
-				<output>ontologyOutput</output>
-			 
+				<!-- setting extension to output as xml -->
+				<output>instancesOutputExample.xml</output>
 			</macro>
 			
-			 
+			<macro>
+				<template>ontology.vm</template>
+				<for>ontology</for>
+				<output>ontologyOutputExample</output>
+			</macro>
+
 			<macro>
 				<template>project.vm</template>
 				<for>project</for>
-				<output>projectOutput</output>
+				<output>projectOutputExample</output>
 			</macro>
-			  
-			<macro>
-				<template>subclass.vm</template>
-				<for>subclass</for>
-				<output>subclassDirectory</output>
-			</macro>
-			<macro>
-				<template>superclass.vm</template>
-				<for>superclass</for>
-				<output>superclassDirectory</output>
-			</macro>			
-			
+			  			
 		</macros>
 </Template>
 ```
