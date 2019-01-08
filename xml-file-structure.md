@@ -83,7 +83,7 @@ Here XML example with correct schema
 			<macro>
 				<template>propertyValues.vm</template>
 				<for>objectProperties</for>
-				<!-- setting extension to output as txt -->
+				<!-- setting extension output as txt -->
 				<output>propertyValuesOutputExample.txt</output>
 				
 			</macro>
@@ -91,14 +91,14 @@ Here XML example with correct schema
 			 <macro>
 				<template>enumerations.vm</template>
 				<for>enumeration</for>
-				<!-- setting extension to output as java -->
+				<!-- setting extension output as java -->
 				<output>enumerationsOutputExample.java</output>
 			</macro>
 			
 			<macro>
 				<template>instances.vm</template>
 				<for>instance</for>
-				<!-- setting extension to output as xml -->
+				<!-- setting extension output as xml -->
 				<output>instancesOutputExample.xml</output>
 			</macro>
 			
