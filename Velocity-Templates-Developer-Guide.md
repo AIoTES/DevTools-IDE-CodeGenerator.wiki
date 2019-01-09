@@ -17,7 +17,7 @@ Examples
 
 to get name of OWLClass `$class.getIRI().getShortForm()`
 
-to get a variable name `$variableName.getName()`, and get the value of it `$variableName.getDefaultValue()`
+to get a variable name use $varName
 
 to get a count of all classes insite an ontology `$ontology.getClassesInSignature().size() `
 
