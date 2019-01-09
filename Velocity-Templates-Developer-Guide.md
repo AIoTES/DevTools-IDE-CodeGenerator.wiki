@@ -7,10 +7,11 @@ The process starts in ontologies, entering in each ontology processing each clas
 The template developer has access to the aspects of ontology following next list:
 
 * $variable: The developer has access to XML variables in all moment of the process. To access to a variables given into XML file user must use the $ symbol and the variable name
-* $ontologyCompleteList: To access  to a `List<OWLOntology>` of all ontologies loaded
-* $ontology: To access to current `OWLOntology` 
-* $instances: to access to `Set<OWLNamedIndividual>` of instances of each class into each ontology in project
-* $propertyValues:  to  access to `Set< NodeSet<OWLNamedIndividual> >` of  object property values for each class individual
+* $ontologyCompleteList: To access  to a List<OWLOntology> of all ontologies loaded
+* $ontology: To access to current [OWLOntology] (http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLOntology.html) 
+* $instances: to access to Set<[OWLNamedIndividual](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLNamedIndividual.html)> of instances of each class into each ontology in project
+* $propertyValues:  to  access to Set< NodeSet<[OWLNamedIndividual](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLNamedIndividual.html)> > of  object property values for each class individual
+* $class to access to [OWLClass](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLClass.html)
 
 Examples
 
