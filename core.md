@@ -1,11 +1,23 @@
 The core of this tool is builded totally in Java, giving us a lot of compatibilities and uses for various operating systems. This tool uses maven to manage all dependencies and make more easy use for developers wich need import the core to his projects. 
 To use the core, the developer must follow a simple steps:
 
+1. First you need no create XmlParser, OntologyLoader, TemplateDataModel and GenerateProject  variables
+ * XmlParser class parse the given xml file to TemplateDataModel type
+ * OntologyLoader resolve the given ontology path (if is web or local)
+ * GenerateProject the main class to process all ontology
+ * TemplateDataModel class represent the xml file in Java code
 
+2. Use parse method from XmlParser class to get a reference from TemplateDataModel
+3. Add to GenerateProject object the TemplateDataModel
+4. Add to GenerateProject object the ontology
+5. Add to GenerateProject object the output directory (to store generated files)
+6. Add variables to GenerateProject object
+7. Use process method to start code generation
 ```
 XmlParser parser = new XmlParser();
 OntologyLoader ontologyLoader = new OntologyLoader();
 GenerateProject genPro = new GenerateProject();
+TemplateDataModel model = new TemplateDataMode();
 //get instance of TemplateDataModel,giving to method the local file path or URL of the xml location
 this.model=this.parser.generateXMLCoordinator(this.templateBasePath+"complexXml.xml");
 //set XML model to generate project 
