@@ -7,12 +7,14 @@ To use the core, the developer must follow a simple steps:
  * GenerateProject the main class to process all ontology
  * TemplateDataModel class represent the xml file in Java code
 
-2. Use parse method from XmlParser class to get a reference from TemplateDataModel
+2. Use generateXMLCoordinator method from XmlParser class to get a reference from TemplateDataModel. If some problem occur in the process...the method will return null
 3. Add to GenerateProject object the TemplateDataModel
 4. Add to GenerateProject object the ontology
 5. Add to GenerateProject object the output directory (to store generated files)
 6. Add variables to GenerateProject object
-7. Use process method to start code generation
+7. Use process method to start code generation.
+
+
 ```
 XmlParser parser = new XmlParser();
 OntologyLoader ontologyLoader = new OntologyLoader();
@@ -29,6 +31,12 @@ this.genPro.setOutputFolder("target/completeTest/");
 this.genPro.setVariable("targetOperatingSystem","Linux");
 this.genPro.setVariable( "cardinality", "2");
 this.genPro.setVariable( "templateCount", "2");
-this.genPro.setVariable( "ontologyCount", "88")
-genPro.process();
+this.genPro.setVariable( "ontologyCount", "88");
+
+try{
+        assertTrue(genPro.process());
+}catch(Exception ex) {
+	ex.printStackTrace();
+}
 ```
+
