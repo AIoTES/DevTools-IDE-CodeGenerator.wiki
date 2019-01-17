@@ -12,9 +12,9 @@ C- Inthis section user must put the output directory to store generated code...e
 
 D- This option is to select if the tool need to process all imported ontologies recursively together the actual ontology
 
-**** Configuring Protege
+**Configuring Protege**
 
-To use this plugin into [Protege](https://protege.stanford.edu/), the user must put the jar file of plugin into directory called "plugins" on Protege main directory;
+Before [download](https://protege.stanford.edu/),the user must put the jar plugin file of CodeGenerator into directory called "plugins" on Protege main directory;
 Additionally, the user have to add the following bundles into "bundles" directory (search in the table the bundle link in the row called "files" and download the bundle file):
 *  [org.apache.servicemix.bundles.commons-collections-3.2.1_3.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3)
 *  [org.apache.servicemix.bundles.commons-lang-2.4_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang/2.4_6)
