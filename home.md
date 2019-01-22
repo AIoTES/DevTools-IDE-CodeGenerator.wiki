@@ -23,4 +23,4 @@ Are files written following [Velocity Template Language (VTL)](http://velocity.a
 
 **Uses**
 
-The code generator tool has a [Protege Plugin](protege-plugin-guide) to be used in Protege Ontology editor, a Maven plugin, and a REST service to use as a set of web services.
+The code generator tool has a [Protege Plugin](protege-plugin-guide) to be used in Protege Ontology editor, a [Maven plugin](Maven-plugin-guide), and a [REST service](REST-plugin-guide) to use as a set of web services.
