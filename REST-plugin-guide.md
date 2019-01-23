@@ -18,3 +18,11 @@ The Json to get into POST request have the following structure:
 **Json example**
 
 `{ template: "http://localhost/template/complexXml.xml", ontologies:[{url:"https://protege.stanford.edu/ontologies/pizza/pizza.owl", recursive:"true"},{url:"D:/ontologies/Example.owl",recursive:"false"}], variables:{"localDate":"1-23-2018", "timeZone":"(GMT+01:00)"} }`
+
+**REST service response**
+
+When the process of generate code is finish, the service will send a link to user allowing to see the result into web browser
+
+
+
+
