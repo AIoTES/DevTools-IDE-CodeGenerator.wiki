@@ -18,11 +18,13 @@ The XML file has an defined structure, following the next tags:
      - **default**: indicate the default value of variable
      - **required**: indicate if he variable is required or not 
      - **description**: description to variable
-- **macros** (obligatory): a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros tag represents a set of single macros:
+
+-**macros** (obligatory): a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros tag represents a set of single macros:
+
    -**macro**: represents a simple macro, with it's atributes below:
-     - **template**: indicate the name of template to apply
-     - **for**: indicate the aspect of ontology to process (class, instance,etc)
-     - **output**: indicate the name of generated file
+     -**template**: indicate the name of template to apply
+     -**for**: indicate the aspect of ontology to process (class, instance,etc)
+     -**output**: indicate the name of generated file
 
 The XML can contain velocity recognizable code to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output director. For example, user can use into XML to get output file name according  OWLCLassInstance class name: `<output>${OWLCLassInstance.getIRI().getShortForm()}</output>`
 
