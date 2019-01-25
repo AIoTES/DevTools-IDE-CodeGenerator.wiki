@@ -49,10 +49,7 @@ The following tags are obligatory
 		<template-name>XMLExample</template-name>
 		<template-version>1.0</template-version>
 		<template-description>this template is an example of structure of xml coordinator file</template-description>
-		<template-author>
-			<author-name>eduardo</author-name>
-			<author-email>buhid</author-email>	
-		</template-author>
+
 		
 			<variables>
 					<variable>
