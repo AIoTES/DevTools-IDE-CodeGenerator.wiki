@@ -12,20 +12,31 @@ The XML file has an defined structure, following the next tags:
  - **author-name**: tag to indicate the name of author
  - **author-email**: tag to indicate the e-mail  of author 
  - **author-phone**: tag to indicate author’s phone
-- **variables**(optional): indicates if the developer need to add extra variables to the process, the variables tag has a sub-structure:
- - **variable**
-   - **name**: indicate variable’s name
-   - **default**: indicate the default value of variable
-   - **required**: indicate if he variable is required or not 
-   - **description**: description to variable
-- **macros**: a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros have a sub-structure too:
-  - **macro**
-   - **template**: indicate the name of template to apply
-   - **for**: indicate the aspect of ontology to process (class, instance,etc)
+- **variables**(optional): indicates if the developer need to add extra variables to the process, the variables tag has a sub-structure. This tag represent a set of single variables:
+   -**variable**: represent a simple variable, with it's atributes below
+     - **name**: indicate variable’s name
+     - **default**: indicate the default value of variable
+     - **required**: indicate if he variable is required or not 
+     - **description**: description to variable
+- **macros** (obligatory): a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros tag represents a set of single macros:
+   -**macro**: represents a simple macro, with it's atributes below:
+     - **template**: indicate the name of template to apply
+     - **for**: indicate the aspect of ontology to process (class, instance,etc)
+     - **output**: indicate the name of generated file
 
 The XML can contain velocity recognizable code to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output director. For example, user can use into XML to get output file name according  OWLCLassInstance class name: `<output>${OWLCLassInstance.getIRI().getShortForm()}</output>`
 
-Here XML example with correct schema
+**Obligatory and nor obligatory tags**
+
+Some tags into XML are not obligatory, like author or variables. This means if the user dont need to add some extra variables or the author information is not necessary.
+The macro tags is obligatory, becose it dont have sense to use a xml coordinator file without any macro to apply
+
+The following tags are obligatory
+
+* <macros> and all of its subtags (macro,template, for,output)   
+* all the tags of XML which defines the xml structure, like the schemalocation, version and root tag 
+ 
+ Example of Xml coordinator file with correct schema
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
