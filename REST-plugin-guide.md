@@ -13,6 +13,7 @@ The Json to get into POST request have the following structure:
 *  variables: the name-value  of extra variables to add into process  
 
 *note*: The URL of ontology or xml coordinator can be a path to local file
+
 *note*: The user can provide more of one ontology into the json, and more of one variable
 
 **Json example**
