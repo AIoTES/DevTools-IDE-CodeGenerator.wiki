@@ -21,12 +21,13 @@ OntologyLoader ontologyLoader = new OntologyLoader();
 GenerateProject genPro = new GenerateProject();
 TemplateDataModel model = new TemplateDataMode();
 //get instance of TemplateDataModel,giving to method the local file path or URL of the xml location
-this.model=this.parser.generateXMLCoordinator(this.templateBasePath+"complexXml.xml");
+this.model=this.parser.generateXMLCoordinator("/templates/CodeGenerator/xml/example_file.xml");
 //set XML model to generate project 
 this.genPro.setMainModel(this.model);
-//set the ontology to project and recursive state	this.genPro.addOntology(this.ontologyLoader.loadOntology(this.ontologyBasePath+"universidad.owl"), true);
+//set the ontology to project and recursive state	
+this.genPro.addOntology(this.ontologyLoader.loadOntology("/templates/CodeGenerator/ontology/exampleOntology.owl"), true);
 //set output directory
-this.genPro.setOutputFolder("target/completeTest/");
+this.genPro.setOutputFolder("target/CodeGeneratorTool/");
 //add value to variables
 this.genPro.setVariable("targetOperatingSystem","Linux");
 this.genPro.setVariable( "cardinality", "2");
@@ -34,7 +35,7 @@ this.genPro.setVariable( "templateCount", "2");
 this.genPro.setVariable( "ontologyCount", "88");
 
 try{
-        assertTrue(genPro.process());
+        genPro.process();
 }catch(Exception ex) {
 	ex.printStackTrace();
 }
