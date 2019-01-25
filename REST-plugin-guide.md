@@ -21,7 +21,7 @@ The Json to get into POST request have the following structure:
 
 **REST service response**
 
-When the process of generate code is finish, the service will send a link to user allowing to see the result into web browser
+When the process of generate code is finish, the service will send a link to user allowing to see the result into web browser. Clicking in given link, the user will see all the generated files on web browser
 
 
 
