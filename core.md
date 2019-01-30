@@ -15,7 +15,7 @@ To use the core, for example to create your own plugin, the developer must follo
 7. Use process method to start code generation.
 
 
-```
+```java
 XmlParser parser = new XmlParser();
 OntologyLoader ontologyLoader = new OntologyLoader();
 GenerateProject genPro = new GenerateProject();
