@@ -1,5 +1,5 @@
-The core of this tool is builded totally in Java, giving us a lot of compatibilities and uses for various operating systems. This tool uses maven to manage all dependencies and make more easy use for developers wich need import the core to his projects. 
-To use the core, the developer must follow a simple steps:
+The core of this tool is builded totally in Java, giving us a lot of compatibilities and uses for various operating systems. This tool uses maven to manage all dependencies and makes it easy to use for developers who need import the core to their projects. 
+To use the core, for example to create your own plugin, the developer must follow a simple steps:
 
 1. First you need no create XmlParser, OntologyLoader, TemplateDataModel and GenerateProject  variables
  * XmlParser class parse the given xml file to TemplateDataModel type
