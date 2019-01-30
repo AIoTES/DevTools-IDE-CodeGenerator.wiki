@@ -1,21 +1,21 @@
 **Code Generator Tool**
 
-Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or framework-specific interfaces or any text based files. 
-The user just need to provide a XML file to set basic configuration, and set the output directory for the generated code.
+Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or framework-specific interfaces or any text based file structure. 
+The user just needs to provide a XML file reference, a basic configuration, and set the output directory for the generated code.
 
 
 **Template system**
 
-This tool work with a *template system* composed of an xml file (template coordinator) and velocity macro file/s (code macros). Basically, the tool uses the template system provided by the user. This template system describes how to process the ontology generating the code accordingly.
+This tool works with a *template system* composed of an xml file (template coordinator) and velocity macro file/s (code macros). Basically, the tool uses the template system referenced by the user. This template system describes how to process the ontology, and the required additional information for generating the code accordingly.
 
-The purpose of template system is allow to the user decide which velocity macro apply for each aspect of ontology setting up it in xml file, defining procedimentaly each output file for the output project.
+The purpose of template system is allow to decide which velocity macro apply for each aspect of ontology, defining procedimentaly each output file for the output project.
 
  
 **XML file**
 
-XML has a [defined structure](xml-file-structure), which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognisable for the complement. The XML file refers to xsd schema who validate the xml document  and provide all components to build consistent XML file. 
+XML has a [defined structure](xml-file-structure), which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable to the tool. The XML file refers to xsd schema to validate the xml document and provide all components to build consistent XML file. 
 
-The XML File is the template system coordinator, defining any extra variable needed by the end user, and how to apply the different macro templates. This application is available as described in OWLAPI access to ontologies, i.e: the whole ontology, each class, each enumeration, each instance, each property; additionally a project application is defined, which is just applied once every generation process.
+The XML File is the template system coordinator, defining any extra variable which needs to be provided by the end user, and how to apply the different macro templates. This application is available as described in OWLAPI access to ontologies, i.e: the whole ontology, each class, each enumeration, each instance, each property; additionally a project application is defined, which is just applied once every generation process.
 
 **Velocity Templates**  
 
