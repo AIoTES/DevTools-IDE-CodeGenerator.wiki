@@ -22,7 +22,8 @@ The template developer has access to the aspects of ontology following next list
 * **$[StaticClassName]**: to access to static methods on givn class. see [Xml file structure](https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/xml-file-structure)
 
 
-Not all variables will be available, for example for project level macros $ontology, $class nor $instance will be available. But for class level macros both $ontology, and $class will be available.
+Not all variables will be available into velocity context at the moment to process the ontologies, for example in project level macros the variables  $ontology, $class or $instance will not be available. But for class level macros both $ontology,$project and $class will be available.The developer need to respect the order for process the velocity macros.
+If the user call $class into velocity macro for project...the program will throw an error, but him can access to any ontology loaded
 
 ## Examples
 
