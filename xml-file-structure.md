@@ -28,7 +28,7 @@ The XML file has an defined structure, following the next tags:
        - **package**: the package to class to be added manually into velocity context
 
 
-Note: The import tag is not obligatory, and the user can add or not imports into each macro.On the context, the static class will be accessible through the class name. For example if the user add hte class org.semanticweb.owlapi.model.AxiomType, into velocity template can acess to it via $AxiomType 
+Note: The import tag is not obligatory and the user can add or not imports into each macro. In the context, the static class will be accessible through the class name. For example if the user add the class org.semanticweb.owlapi.model.AxiomType, into velocity template can acess to it via $AxiomType 
 
 The XML can contain velocity recognizable code to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output director. For example, user can use into XML to get output file name according  OWLCLassInstance class name: `<output>${OWLCLassInstance.getIRI().getShortForm()}</output>`
 
