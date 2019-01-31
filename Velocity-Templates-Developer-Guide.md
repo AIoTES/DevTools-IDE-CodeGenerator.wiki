@@ -19,6 +19,7 @@ The template developer has access to the aspects of ontology following next list
 * **$propertyValues**:  to  access to Set< NodeSet<[OWLNamedIndividual](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLNamedIndividual.html)> > of  object property values for each class individual
 * **$class** to access to [OWLClass](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLClass.html)
 * **$reasoner.getReasoner()** to access a [OWLReasoner](https://owlcs.github.io/owlapi/apidocs_4/org/semanticweb/owlapi/reasoner/OWLReasoner.html)
+* **$[StaticClassName]**: to access to static methods on givn class. see [Xml file structure](https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/xml-file-structure)
 
 
 Not all variables will be available, for example for project level macros $ontology, $class nor $instance will be available. But for class level macros both $ontology, and $class will be available.
