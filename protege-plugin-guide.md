@@ -1,6 +1,6 @@
 Once installed, and Protege has started, the user can access to the plugin selecting in Protege menu bar tools>CodeGenerator tool.
 
-![protege-screen1-explain](/uploads/f179bd9a356b1c0eb44447a9299a2601/protege-screen1-explain.jpg)
+![protege-screen1-explain](./protege-screen1-explain.png)
 
 A- XML source field: This field is to set the location of XML file, user can paste the location of it, or use the button with the three dots to pen file chooser dialog to navidage to select a local XML file.
 If the given path to XML file is correct, and XLM file is loaded sucessfully; the location will be stored to be selected if user needs to load it again.
@@ -13,7 +13,7 @@ D- This option is to select if the tool need to process all imported ontologies 
 
 ## Installation
 
-After [download](https://protege.stanford.edu/) Protege,the user must put the jar plugin file of CodeGenerator into directory called "plugins" on Protege main directory.
+After [downloading](https://protege.stanford.edu/) Protege,the user must put the jar plugin file of CodeGenerator into directory called "plugins" on Protege main directory.
 Additionally, the user have to add the following bundles into "bundles" directory (search in the table the bundle link in the row called "files" and download the bundle file):
 *  [org.apache.servicemix.bundles.commons-collections-3.2.1_3.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3)
 *  [org.apache.servicemix.bundles.commons-lang-2.4_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang/2.4_6)

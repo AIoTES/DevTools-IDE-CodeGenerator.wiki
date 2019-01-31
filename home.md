@@ -13,14 +13,14 @@ The purpose of template system is allow to decide which velocity macro apply for
  
 **XML file**
 
-XML has a [defined structure](xml-file-structure), which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable to the tool. The XML file refers to xsd schema to validate the xml document and provide all components to build consistent XML file. 
+XML has a [defined structure](./xml-file-structure), which provides a reliable data structure without ambiguities and semantic errors. The purpose of this is to provide a uniform and structured information recognizable to the tool. The XML file refers to xsd schema to validate the xml document and provide all components to build consistent XML file. 
 
 The XML File is the template system coordinator, defining any extra variable which needs to be provided by the end user, and how to apply the different macro templates. This application is available as described in OWLAPI access to ontologies, i.e: the whole ontology, each class, each enumeration, each instance, each property; additionally a project application is defined, which is just applied once every generation process.
 
 **Velocity Templates**  
 
-Are files written following [Velocity Template Language (VTL)](http://velocity.apache.org/engine/1.7/vtl-reference.html) structure. The CodeGenerator tool reads the velocity templates and replace the VTL code with the content of ontology. [In this guide ](Template-development-guide) the velocity templates developer have the information to access to the content provided by tool to access into each ontology aspects
+Are files written following [Velocity Template Language (VTL)](http://velocity.apache.org/engine/1.7/vtl-reference.html) structure. The CodeGenerator tool reads the velocity templates and replace the VTL code with the content of ontology. [In this guide ](./Velocity-Templates-Developer-Guide) the velocity templates developer have the information to access to the content provided by tool to access into each ontology aspects
 
 **Uses**
 
-The code generator tool has a [Protege Plugin](protege-plugin-guide) to be used in Protege Ontology editor, a [Maven plugin](Maven-plugin-guide), and a [REST service](REST-plugin-guide) to use as a set of web services.
+The code generator tool has a [Protege Plugin](./protege-plugin-guide) to be used in Protege Ontology editor, a [Maven plugin](./Maven-plugin-guide), and a [REST service](./REST-plugin-guide) to use as a set of web services.
