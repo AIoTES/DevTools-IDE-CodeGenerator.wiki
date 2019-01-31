@@ -9,7 +9,7 @@ The XML file has an defined structure, following the next tags:
 - **template-version** (optional) :  tag to indicate the version of the template
 - **template-description** (optional): tag to add a description 
 - **variables**(optional): indicates if the developer need to add extra variables to the process, the variables tag has a sub-structure. This tag represent a set of single variables:
-   -**variable**: represent a simple variable, with it's atributes below
+   - **variable**: represent a simple variable, with it's atributes below
      - **name**: indicate variable’s name
      - **default**: indicate the default value of variable
      - **required**: indicate if he variable is required or not 
