@@ -31,5 +31,3 @@ to get name of OWLClass `$class.getIRI().getShortForm()`
 to get a variable named *varName* use `$varName` or `${varName}`
 
 to get a count of all classes inside an ontology `$ontology.getClassesInSignature().size() `
-
-to use static classes following the mentioned trick `$ontology.getAxioms($AxiomType.DATA_PROPERTY_ASSERTION)`
