@@ -19,12 +19,16 @@ The XML file has an defined structure, following the next tags:
      - **required**: indicate if he variable is required or not 
      - **description**: description to variable
 
--**macros** (obligatory): a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros tag represents a set of single macros:
+- **macros** (obligatory): a macro represent an aspect into ontology to process and apply  velocity macro to generate specified code. Macros tag represents a set of single macros:
+     - **macro**: represents a simple macro, with it's atributes below:
+     - **template**: indicate the name of template to apply
+     - **for**: indicate the aspect of ontology to process (class, instance,etc)
+     - **output**: indicate the name of generated file
+     - **imports**: indicate the static classes to be imported
+       - **package**: the package to class to be added manually into velocity context
 
-   -**macro**: represents a simple macro, with it's atributes below:
-     -**template**: indicate the name of template to apply
-     -**for**: indicate the aspect of ontology to process (class, instance,etc)
-     -**output**: indicate the name of generated file
+
+Note: The import tag is not obligatory, and the user can add or not imports into each macro.On the context, the static class will be accessible through the class name. For example if the user add hte class org.semanticweb.owlapi.model.AxiomType, into velocity template can acess to it via $AxiomType 
 
 The XML can contain velocity recognizable code to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output director. For example, user can use into XML to get output file name according  OWLCLassInstance class name: `<output>${OWLCLassInstance.getIRI().getShortForm()}</output>`
 
@@ -110,6 +114,9 @@ The following tags are obligatory
 				<for>instance</for>
 				<!-- setting extension output as xml -->
 				<output>instancesOutputExample.xml</output>
+                                <imports>
+                                   <package>org.semanticweb.owlapi.model.AxiomType</package>
+                                </imports>
 			</macro>
 			
 			<macro>
