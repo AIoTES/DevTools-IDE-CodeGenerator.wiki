@@ -68,8 +68,6 @@ The following tags are obligatory
 				<required>true</required>
 				<description>"variable to set target os"</description>				
 			</variable>
-					
-
 		</variables>
 		<macros>
 			<!--  -->
@@ -87,20 +85,6 @@ The following tags are obligatory
 				<template>classes2.vm</template>
 				<for>class</for>
 				<output>classes2/${ontology.getOntologyID().getOntologyIRI()}</output>
-			</macro>
-			
-			<macro>
-				<template>propertyValues.vm</template>
-				<for>objectProperties</for>
-				<!-- setting extension output as txt -->
-				<output>propertyValuesOutputExample.txt</output>
-			</macro>
-			
-			 <macro>
-				<template>enumerations.vm</template>
-				<for>enumeration</for>
-				<!-- setting extension output as java -->
-				<output>enumerationsOutputExample.java</output>
 			</macro>
 			
 			<macro>
