@@ -24,21 +24,6 @@ The template developer has access to the aspects of ontology following next list
 
 Not all variables will be available, for example for project level macros $ontology, $class nor $instance will be available. But for class level macros both $ontology, and $class will be available.
 
-
-## Tricks
-
-To get reference to static classes, the user can do the following:
-
-* Declare a variable with empty string content using $Object given from template system
-* Declare another variable,use $Object and the package of the needed class to access to it
-
-for example, to acces to AxiomTme user can do:
-
-```
-#set($Object='')
-#set($AxiomType=$Object.class.forName('org.semanticweb.owlapi.model.AxiomType'))
-```
-
 ## Examples
 
 to get name of OWLClass `$class.getIRI().getShortForm()`
