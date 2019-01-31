@@ -8,10 +8,6 @@ The XML file has an defined structure, following the next tags:
 - **template-name** (optional):  tag to set the name of template
 - **template-version** (optional) :  tag to indicate the version of the template
 - **template-description** (optional): tag to add a description 
-- **template-author** (optional): has a sub structure to indicate information from author
- - **author-name**: tag to indicate the name of author
- - **author-email**: tag to indicate the e-mail  of author 
- - **author-phone**: tag to indicate author’s phone
 - **variables**(optional): indicates if the developer need to add extra variables to the process, the variables tag has a sub-structure. This tag represent a set of single variables:
    -**variable**: represent a simple variable, with it's atributes below
      - **name**: indicate variable’s name
@@ -55,23 +51,23 @@ The following tags are obligatory
 		<template-description>this template is an example of structure of xml coordinator file</template-description>
 
 		
-			<variables>
-					<variable>
-						<!-- this variable is for put into project a name of package-->
-						<name>packageName</name>
-						<default></default>
-						<!-- if required content is empty or is "false", the program interpret it to false.Otherwise, the program will interpret the containing text (true or false)-->
-						<required></required>
-						<!-- provide a description to the purpose of this variable, is not obligatory-->
-						<description>"variable to setpackage name"</description>					
-					</variable>
+		<variables>
+			<variable>
+				<!-- this variable is for put into project a name of package-->
+				<name>packageName</name>
+				<default></default>
+				<!-- if required content is empty or is "false", the program interpret it to false.Otherwise, the program will interpret the containing text (true or false)-->
+				<required></required>
+				<!-- provide a description to the purpose of this variable, is not obligatory-->
+				<description>"variable to setpackage name"</description>					
+			</variable>
 				
-					<variable>
-						<name>targetOperatingSystem</name>
-						<default>windows</default>
-						<required>true</required>
-						<description>"variable to set target os"</description>						
-					</variable>
+			<variable>
+				<name>targetOperatingSystem</name>
+				<default>windows</default>
+				<required>true</required>
+				<description>"variable to set target os"</description>				
+			</variable>
 					
 
 		</variables>
@@ -91,7 +87,6 @@ The following tags are obligatory
 				<template>classes2.vm</template>
 				<for>class</for>
 				<output>classes2/${ontology.getOntologyID().getOntologyIRI()}</output>
-				 
 			</macro>
 			
 			<macro>
@@ -99,7 +94,6 @@ The following tags are obligatory
 				<for>objectProperties</for>
 				<!-- setting extension output as txt -->
 				<output>propertyValuesOutputExample.txt</output>
-				
 			</macro>
 			
 			 <macro>
@@ -114,9 +108,9 @@ The following tags are obligatory
 				<for>instance</for>
 				<!-- setting extension output as xml -->
 				<output>instancesOutputExample.xml</output>
-                                <imports>
-                                   <package>org.semanticweb.owlapi.model.AxiomType</package>
-                                </imports>
+				<imports>
+					<package>org.semanticweb.owlapi.model.AxiomType</package>
+				</imports>
 			</macro>
 			
 			<macro>
