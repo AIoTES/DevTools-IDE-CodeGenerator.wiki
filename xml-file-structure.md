@@ -72,7 +72,7 @@ The XML file has an defined structure, following the next tags:
 				<!-- setting extension output as xml -->
 				<output>instancesOutputExample.xml</output>
 				<imports>
-					<package>org.semanticweb.owlapi.model.AxiomType</package>
+					<FullyQalifiedName>org.semanticweb.owlapi.model.AxiomType</FullyQalifiedName>
 				</imports>
 			</macro>
 			
