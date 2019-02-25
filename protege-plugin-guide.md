@@ -19,4 +19,4 @@ Additionally, the user have to add the following bundles into "bundles" director
 *  [org.apache.servicemix.bundles.commons-lang-2.4_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang/2.4_6)
 *  [jfact-4.0.4.jar](https://mvnrepository.com/artifact/net.sourceforge.owlapi/jfact/4.0.4)
 *  [org.apache.servicemix.bundles.jsoup-1.5.2_2.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.jsoup/1.5.2_2)
-*  [org.apache.servicemix.bundles.velocity-1.7_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_**6)
+*  [org.apache.servicemix.bundles.velocity-1.7_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6)
