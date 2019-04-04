@@ -6,7 +6,8 @@ The process follows the following order (these are the expected values of the fo
 2. ontology : each ontology, in loading order, will be processed.
 3. class : once an ontology is processed all the classes for the given ontology is processed
 4. instance : For each ontology all the instances, in the given order. That way the tool walk through all the elements in ontology.
-5. object properties: for each instance of each class, the program will process it 
+5. object properties: for each instance of each class, the program will process it
+6. data properties: for each instance of each class, the program will process it 
 
 [Velocity Template Language (VTL) documentation](http://velocity.apache.org/engine/1.7/user-guide.html) 
 
@@ -16,7 +17,9 @@ The template developer has access to the aspects of ontology following next list
 * **$date**: The developer can acces to [Date](https://docs.oracle.com/javase/8/docs/api/java/util/Date.html) class
 * **$[variableName]**: The developer has access to XML variables in all moment of the process. To access to a variables given into XML file user must use the $ symbol and the variable name. The variable values are always String.If the developer use `$varname`, velocity will print the variable name. If the developer use `$varname.getValue()` velocity give to the user the value of the variable
 * **$[StaticClassName]**: to access to static methods in imports tag. See [Xml file structure](https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/xml-file-structure)
-* **$output** to get the output directory path
+* **$project** to get the instance of the main class into core. With this reference the developer can access to:
+  -  **getOntologies2BProcesed**  Set<*OWLOntology*> of all ontologies to be processed
+  -  **getOutputDir** to get the path to output directory
 
 *variables only available in the process order*
 * **$ontologyCompleteList**: To access the List<OWLOntology> of all ontologies loaded
