@@ -12,11 +12,15 @@ The XML file has an defined structure, following the next tags:
 - **macros** (obligatory): a macro represent an aspect of the ontology to process and apply velocity macro to generate specified code. Macros tag represents a set of single macros:
      - **macro**: represents a simple macro, with it's attributes below:
      - **template**: indicate the name of the velocity template to apply for this ontology aspect
-     - **for**: indicate the aspect of ontology to process. The value is one of: class, instance,ontology, or project; indicating whether the macro is applied for every class, instance, ontology or once respectively.
+     - **for**: indicate the aspect of ontology to process. The value is one of: class, NamedIndividual,Ontology,DataProperties,ObjectProperties,Annotations or Project indicating whether the macro is applied for every class, instance, ontology ,DataProperties,ObjectProperties,Annotations respectively.
      - **output**: indicate the name of generated file, relative to the output directory. Velocity language may be used to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output directory. For example, to set output file name according  class name: `<output>${class.getIRI().getShortForm()}</output>`. If the file exists then the output will be appended. If the result is either an empty string, or a directory, the application will be skipped.
      - **imports** (optional): indicate the static classes to be imported as Variables.
        - **FullyQualifiedName**: the class name of the class to be added manually into velocity context. In the context, the static class will be accessible through the class name. For example if the user add the class org.semanticweb.owlapi.model.AxiomType, into velocity template can access to it via $AxiomType 
  
+
+**in all cases the tag is mandatory. It can be empty but it must be**
+
+
  Example of Xml coordinator file with correct schema
 
 ```xml
