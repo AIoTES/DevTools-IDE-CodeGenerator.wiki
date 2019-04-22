@@ -52,22 +52,22 @@ The XML file has an defined structure, following the next tags:
 			<!--  -->
 			<macro>
 				<!-- name of velocity template file to apply -->
-				<template>classes.vm</template>
+				<template>classes2.vm</template>
 				<!-- name of macro target (for example, this macro is for class and aplly classes.vm to any class of each ontology) -->
-				<for>class</for>
+				<for>Class</for>
 				<!-- this tag tell to the program to create a directory called classes, into this directory will be generated a file who get the name of each class  -->
 				<!-- note: in this example the output tag don't provide a extension for resultant files...the user can set it as txt, java, etc( .../${class.getIRI().getShortForm().txt ) -->
 				<output>classes/${class.getIRI().getShortForm()}</output>
 			</macro>
 			<!-- user can create more of one macro for each ontology aspect, and use a different velocity template for each one macro -->
 			<macro>
-				<template>classes2.vm</template>
-				<for>class</for>
+				<template>class.vm</template>
+				<for>Class</for>
 				<output>classes2/${ontology.getOntologyID().getOntologyIRI()}</output>
 			</macro>
 			
 			<macro>
-				<template>instances.vm</template>
+				<template>Individuals.vm</template>
 				<for>instance</for>
 				<!-- setting extension output as xml -->
 				<output>instancesOutputExample.xml</output>
@@ -77,7 +77,7 @@ The XML file has an defined structure, following the next tags:
 			</macro>
 			
 			<macro>
-				<template>ontology.vm</template>
+				<template>Ontology.vm</template>
 				<for>ontology</for>
 				<output>ontologyOutputExample</output>
 			</macro>
@@ -85,7 +85,23 @@ The XML file has an defined structure, following the next tags:
 			<macro>
 				<template>project.vm</template>
 				<for>project</for>
-				<output>projectOutputExample</output>
+				<output>data_props.json</output>
+			</macro>
+			<macro>
+				<template>objectProperties.vm</template>
+				<for>ObjectProperties</for>
+				<output>obj_props.txt</output>
+			</macro>
+
+			<macro>
+				<template>dataProperties.vm</template>
+				<for>DataProperties</for>
+				<output>/props/props.txt</output>
+			</macro>
+			<macro>
+				<template>ontologyAnnotations.vm</template>
+				<for>Annotations</for>
+				<output>/annotations/annotations.txt</output>
 			</macro>
 			  			
 		</macros>
