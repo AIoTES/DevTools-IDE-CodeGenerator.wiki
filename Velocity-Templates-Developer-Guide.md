@@ -1,14 +1,16 @@
 This guide indicates the basic concepts for the Velocity template developer, helping the developer use all the options provided in the tool.
 First, the developer must have knowledge of [Velocity Template Language](http://velocity.apache.org/engine/1.7/vtl-reference.html), provided in official site.
 
-The process follows the following order (these are the expected values of the foreach component in the XML):
-1. Project : The templates at project level, those that are runned once.
-2. Ontology : each ontology, in loading order, will be processed.
-3. Annotations : All annotations for each ontology,in loading order, will be processed.
-4. Class : once an ontology is processed all the classes for the given ontology is processed
-5. NamedIndividual : For each ontology all the instances, in the given order. That way the tool walk through all the elements in ontology.
-6. ObjectProperties: for each instance of each class, the program will process it
-7. DataProperties: for each instance of each class, the program will process it 
+The process follows the following order (these are the expected values of the "for" tag in the XML):
+1. **Project**: The templates at project level, those that are runned once.
+2. **Ontology**: each ontology, in loading order, will be processed.
+3. **Annotations**: All annotations for each ontology,in loading order, will be processed.
+4. **Class**: once an ontology is processed all the classes for the given ontology is processed
+5. **NamedIndividual**: For each ontology all the instances, in the given order. That way the tool walk through all the elements in ontology.
+6. **ObjectProperties**: for each instance of each class, the program will process it
+7. **DataProperties**: for each instance of each class, the program will process it 
+
+note: inside XML file, the mentioned tags can be putted in any order, but the tool  process it in following this order
 
 [Velocity Template Language (VTL) documentation](http://velocity.apache.org/engine/1.7/user-guide.html) 
 
@@ -31,7 +33,7 @@ The template developer has access to the aspects of ontology following next list
 * **$NamedIndividual**: to acces to [OWLDifferentIndividualsAxiom](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLDifferentIndividualsAxiom.html) representing a instance of actual class
 
 Not all variables will be available into velocity context at the moment to process the ontologies, for example in project level macros the variables  $ontology, $class or $instance will not be available. But for class level macros both $ontology,$project and $class will be available.The developer need to respect the order for process the velocity macros.
-If the user call $class into velocity macro for project...the program will throw an error, but him can access to any ontology loaded
+If the user call $class into velocity macro for project...the program will throw an error,but can access to any ontology loaded and get the class through ontology using OWL API
 
 ## Examples
 
