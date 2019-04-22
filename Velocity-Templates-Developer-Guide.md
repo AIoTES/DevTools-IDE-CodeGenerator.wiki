@@ -30,7 +30,7 @@ The template developer has access to the aspects of ontology following next list
   - **$reasoner.getReasoner()** to access a [OWLReasoner](https://owlcs.github.io/owlapi/apidocs_4/org/semanticweb/owlapi/reasoner/OWLReasoner.html)
 * **$class**: to acces to [OWLClass](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLClass.html)
 
-* **$NamedIndividual**: to acces to [OWLDifferentIndividualsAxiom](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLDifferentIndividualsAxiom.html) representing a instance of actual class
+* **$NamedIndividual**: to acces to [OWLDifferentIndividualsAxiom](http://owlcs.github.io/owlapi/apidocs_5/org/semanticweb/owlapi/model/OWLDifferentIndividualsAxiom.html) representing a instance of actual class. This is only available when the core process Named Individual,Data Properties and Object Properties
 
 Not all variables will be available into velocity context at the moment to process the ontologies, for example in project level macros the variables  $ontology, $class or $instance will not be available. But for class level macros both $ontology,$project and $class will be available.The developer need to respect the order for process the velocity macros.
 If the user call $class into velocity macro for project...the program will throw an error,but can access to any ontology loaded and get the class through ontology using OWL API
