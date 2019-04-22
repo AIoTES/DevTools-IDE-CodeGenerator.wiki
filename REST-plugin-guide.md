@@ -19,7 +19,7 @@ The Json to get into POST request have the following structure:
 
 ```json
 { 
-   template: "http://localhost/template/complexXml.xml", 
+   template: "http://102.58.2.58./template/complexXml.xml", 
    ontologies:[
      {url:"https://protege.stanford.edu/ontologies/pizza/pizza.owl", recursive:"true"}, 
      {url:"D:/ontologies/Example.owl",recursive:"false"}
