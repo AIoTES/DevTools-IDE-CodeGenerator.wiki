@@ -18,7 +18,7 @@ The XML file has an defined structure, following the next tags:
        - **FullyQualifiedName**: the class name of the class to be added manually into velocity context. In the context, the static class will be accessible through the class name. For example if the user add the class org.semanticweb.owlapi.model.AxiomType, into velocity template can access to it via $AxiomType 
  
 
-**in all cases the tag is mandatory. It can be empty but it must be**
+
 
 
  Example of Xml coordinator file with correct schema
