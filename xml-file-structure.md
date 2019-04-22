@@ -68,7 +68,7 @@ The XML file has an defined structure, following the next tags:
 			
 			<macro>
 				<template>Individuals.vm</template>
-				<for>instance</for>
+				<for>Individuals</for>
 				<!-- setting extension output as xml -->
 				<output>instancesOutputExample.xml</output>
 				<imports>
