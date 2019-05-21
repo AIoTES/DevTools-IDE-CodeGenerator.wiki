@@ -46,6 +46,10 @@ In test classes the user can see various examples of how to use the core of the 
 In the tests, the user can distinguish how to use Velocity code into XML file, how to read the data to use in core, and in which order it is provided each one of the objects.
 The test classes also have a web server to run tests to online templates and ontologies, so this the user can see how to use web providers to template system
 
-Catching erros
+Log
 
 You ca use [log4j maven dependecy](https://mvnrepository.com/artifact/log4j/log4/1.2.7). With this logging system you can see what is happening in the process background, also you can see all the alerts and errors detected
+
+Errors
+
+The GenerateProject class has a method called getErrors(), this method return an array of all catched exceptions catched amnog the process 
