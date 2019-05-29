@@ -42,3 +42,10 @@ to get name of OWLClass `$class.getIRI().getShortForm()`
 to get a variable named *varName* use `$varName` or `${varName}`
 
 to get a count of all classes inside an ontology `$ontology.getClassesInSignature().size() `
+
+## Video Tutorial
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=A7DAW8wgotE&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=6&t=10s) 
+
+Here is the  [Link](https://git.activageproject.eu/Example_Code/codegenerator.template.html) to java project used in the video
+
