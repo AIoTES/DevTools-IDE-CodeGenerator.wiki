@@ -31,3 +31,13 @@ The Json to get into POST request have the following structure:
 ## REST service response
 
 When the process of generate code is finished (may take a while, depending on the template), the service will send a link to user allowing to see the result into web browser. Clicking in given link, the user will see all the generated files on web browser. The output may be downloaded using standard tools such as [wget](https://blog.sleeplessbeastie.eu/2017/02/06/how-to-download-files-recursively/), or others.
+
+## Video tutorial of usage and installation
+
+**Installation**
+
+[![RESR Installation](https://img.youtube.com/vi/rS6mhLI09cg/0.jpg)](https://www.youtube.com/watch?v=rS6mhLI09cg&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=4&t=0s)
+
+**Usage**
+
+[![REST usage](https://img.youtube.com/vi/BroCHLL9yhw/0.jpg)](https://www.youtube.com/watch?v=BroCHLL9yhw&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=5&t=0s)
