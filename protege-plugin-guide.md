@@ -11,6 +11,8 @@ C- In this section user must put the output directory to store generated code. A
 
 D- This option is to select if the tool need to process all imported ontologies recursively together the actual ontology, if not selected only the actual ontology (and its classes, instanes, etc) will be processed.
 
+E- Button to show the Template description given into XML file
+
 ## Installation
 
 After [downloading](https://protege.stanford.edu/) Protege,the user must put the jar plugin file of CodeGenerator into directory called "bundles" on Protege main directory.
