@@ -1,11 +1,12 @@
+**Introductory video**
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/tZQktiUzP8E/0.jpg)](https://www.youtube.com/watch?v=tZQktiUzP8E&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=2&t=1sE)
+
+
 **Code Generator Tool**
 
 Creates code from a given ontology using a pluggable template system, depending on which output may be SQL statements, or framework-specific interfaces or any text based file structure. 
 The user just needs to provide a XML file reference, a basic configuration, and set the output directory for the generated code.
-
-**Introductory video**
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/tZQktiUzP8E/0.jpg)](https://www.youtube.com/watch?v=tZQktiUzP8E&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=2&t=1sE)
 
 **Template system**
 
