@@ -20,3 +20,7 @@ Additionally, the user have to add the following bundles into "bundles" director
 *  [jfact-4.0.4.jar](https://mvnrepository.com/artifact/net.sourceforge.owlapi/jfact/4.0.4)
 *  [org.apache.servicemix.bundles.jsoup-1.5.2_2.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.jsoup/1.5.2_2)
 *  [org.apache.servicemix.bundles.velocity-1.7_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6)
+
+## Video explanation
+
+[![ProtegePlugin example video](https://img.youtube.com/vi/lhb9xGS0FRI/0.jpg)](https://www.youtube.com/watch?v=lhb9xGS0FRI&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=3&t=0s)
