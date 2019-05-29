@@ -1,6 +1,6 @@
 Once installed, and Protege has started, the user can access to the plugin selecting in Protege menu bar tools>CodeGenerator tool.
 
-![protege-screen1-explain](./protege-screen1-explain.png)
+![protege-screen1-explain](./protege-screen1-explain.jpg)
 
 A- XML source field: This field is to set the location of XML file, user can paste the location of it, or use the button with the three dots to pen file chooser dialog to navidage to select a local XML file.
 If the given path to XML file is correct, and XLM file is loaded sucessfully; the location will be stored to be selected if user needs to load it again.
