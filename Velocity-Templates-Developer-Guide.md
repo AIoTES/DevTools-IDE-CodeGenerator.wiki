@@ -45,7 +45,15 @@ to get a count of all classes inside an ontology `$ontology.getClassesInSignatur
 
 ## Video Tutorial
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/A7DAW8wgotE/0.jpg)](https://www.youtube.com/watch?v=A7DAW8wgotE&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=6&t=10s) 
+### Quick review of Velocity Template Languaje
+[![Quick review of Velocity Template Languaje](https://img.youtube.com/vi/A7DAW8wgotE/0.jpg)](https://www.youtube.com/watch?v=A7DAW8wgotE) 
 
 Here is the  [Link](https://git.activageproject.eu/Example_Code/codegenerator.template.html) to java project used in the video
+
+### Quick review of OWL API
+[![Quick review of OWL API](https://img.youtube.com/vi/fygIRkPTrKU/0.jpg)](https://www.youtube.com/watch?v=fygIRkPTrKU) 
+
+### Creating Codegenerator Templates
+[![Creating Codegenerator Templates](https://img.youtube.com/vi/3ohyXz2hGOQ/0.jpg)](https://www.youtube.com/watch?v=3ohyXz2hGOQ)
+
 
