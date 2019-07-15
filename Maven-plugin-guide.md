@@ -10,8 +10,16 @@ add the following to your pom.xml:
         <groupId>es.upm.tfo.lst</groupId>
         <artifactId>codegenerator.maven.plugin</artifactId>
         <version>0.0.1-SNAPSHOT</version>
+        <executions>
+          <execution>
+            <id>generate-code</id>
+            <goals>
+              <goal>generate</goal>
+            </goals>
+          </execution>
+        </executions>
 		<configuration>
-			<xmlTemplate>file:///myTemplate/template.xml</xmltemplate>
+			<xmlTemplate>file:///myTemplate/template.xml</xmlTemplate>
 			<outputDirectory>${project.build.directory}</outputDirectory>
                         <localOntologies>${project.basedir}/src/main/owl/</localOntologies>
 			<remoteOntologies> 
