@@ -21,9 +21,12 @@ The template developer has access to the aspects of ontology following next list
 * **$[variableName]**: The developer has access to XML variables in all moment of the process. To access to a variables given into XML file user must use the $ symbol and the variable name. The variable values are always String.If the developer use `$varname`, velocity will print the variable name. If the developer use `$varname.getValue()` velocity give to the user the value of the variable
 * **$[StaticClassName]**: to access to static methods in imports tag. See [Xml file structure](https://gitlab.lst.tfo.upm.es/ebuhid/code.generator/wikis/xml-file-structure)
 * **$project** to get the instance of the main class into core. With this reference the developer can access to:
-  -  **$project.getOntologies2BProcesed**  Set<*OWLOntology*> of all ontologies to be processed
-  -  **$project.getOutputDir** to get the output path
- 
+  -  **$project.getOntologies2BProcesed()**  Set<*OWLOntology*> of all ontologies to be processed
+  -  **$project.getOutputDir()** to get the output path
+  -  **$project.getTemplateName()** to get the template name
+  -  **$project.getTemplateVersion()** to get the template version
+  -  **$project.getTemplateAuthor()** to get the template author 
+  -  **$project.getTemplateDescription()** to get the template description 
 
 *variables only available in the process order*
 
