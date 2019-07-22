@@ -48,7 +48,7 @@ The test classes also have a web server to run tests to online templates and ont
 
 Log
 
-You ca use [log4j maven dependecy](https://mvnrepository.com/artifact/log4j/log4/1.2.7). With this logging system you can see what is happening in the process background, also you can see all the alerts and errors detected
+You can use [log4j maven dependecy](https://mvnrepository.com/artifact/log4j/log4/1.2.7). With this logging system you can see what is happening in the process background, also you can see all the alerts and errors detected
 
 Errors
 
