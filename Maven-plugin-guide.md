@@ -25,7 +25,7 @@ add the following to your pom.xml:
 			<remoteOntologies> 
 				<ontology>https://www.w3.org/ns/sosa/</ontology>
 				<ontology>https://www.w3.org/ns/ssn/</ontology>
-			<remoteOntologies>
+			</remoteOntologies>
                         <recursiveOntologies>
                                  <ontology>https://www.w3.org/ns/sosa/<ontology>
                         </recursiveOntologies>
