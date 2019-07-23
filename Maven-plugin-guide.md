@@ -20,7 +20,7 @@ add the following to your pom.xml:
         </executions>
 		<configuration>
 			<xmlTemplate>file:///myTemplate/template.xml</xmlTemplate>
-			<outputDirectory>${project.build.directory}</outputDirectory>
+			<outputDirectory>${project.build.directory}/generated-sources/owl-gen</outputDirectory>
                         <localOntologies>${project.basedir}/src/main/owl/</localOntologies>
 			<remoteOntologies> 
 				<ontology>https://www.w3.org/ns/sosa/</ontology>
@@ -56,12 +56,12 @@ Location of the folder containing local ontologies to process. Only files with .
 
 ### **&lt;outputDirectory>**
 
-Location of the output.
+Location of the output. It will be added as sources for the compile plugin to use, but it will only compile **.java files.
 
 *   **Type**: java.io.File
 *   **Required**: Yes
 *   **User Property**: outputDir
-*   **Default**: ${project.build.directory}
+*   **Default**: ${project.build.directory}/generated-sources/owl-gen
 
 * * *
 
