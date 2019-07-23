@@ -20,7 +20,7 @@ Additionally, the user have to add the following bundles into "bundles" director
 *  [org.apache.servicemix.bundles.commons-collections-3.2.1_3.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3)
 *  [org.apache.servicemix.bundles.commons-lang-2.4_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang/2.4_6)
 *  [jfact-4.0.4.jar](https://mvnrepository.com/artifact/net.sourceforge.owlapi/jfact/4.0.4)
-*  [jsoup-1.11.3](https://mvnrepository.com/artifact/org.jsoup/jsoup/1.11.3)
+*  [jsoup-1.11.3](https://mvnrepository.com/artifact/org.jsoup/jsoup/1.11.3) (download jar file)
 *  [org.apache.servicemix.bundles.velocity-1.7_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6)
 
 ## Video explanation
