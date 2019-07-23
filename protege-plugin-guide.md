@@ -15,12 +15,12 @@ E- Button to show the Template description given into XML file
 
 ## Installation
 
-After [downloading](https://protege.stanford.edu/) Protege,the user must put the jar plugin file of CodeGenerator into directory called "bundles" on Protege main directory.
+After [downloading](https://protege.stanford.edu/) Protege,the user must put the jar plugin file of CodeGenerator into directory called "plugins" on Protege main directory.
 Additionally, the user have to add the following bundles into "bundles" directory (search in the table the bundle link in the row called "files" and download the bundle file):
 *  [org.apache.servicemix.bundles.commons-collections-3.2.1_3.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3)
 *  [org.apache.servicemix.bundles.commons-lang-2.4_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang/2.4_6)
 *  [jfact-4.0.4.jar](https://mvnrepository.com/artifact/net.sourceforge.owlapi/jfact/4.0.4)
-*  [org.apache.servicemix.bundles.jsoup-1.5.2_2.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.jsoup/1.5.2_2)
+*  [jsoup-1.11.3](https://mvnrepository.com/artifact/org.jsoup/jsoup/1.11.3)
 *  [org.apache.servicemix.bundles.velocity-1.7_6.jar](https://mvnrepository.com/artifact/org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6)
 
 ## Video explanation
