@@ -99,6 +99,6 @@ Variables to add to the Velocity macros.
 
 Location of the XML defining the template system.
 
-*   **Type**: java.net.URL
+*   **Type**: String
 *   **Required**: Yes
 *   **User Property**: template
