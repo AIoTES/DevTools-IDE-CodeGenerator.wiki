@@ -1,2 +1,0 @@
-To acces to the web interface to CodeGenerator REST plugin, you must go to /CodeGenerator/ui.
-This interface allows to you to use the CodeGenerator tool via web to generate code from a given template system
