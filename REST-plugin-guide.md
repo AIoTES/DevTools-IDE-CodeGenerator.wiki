@@ -32,11 +32,19 @@ The Json to get into POST request have the following structure:
 
 When the process of generate code is finished (may take a while, depending on the template), the service will send a link to user allowing to see the result into web browser. Clicking in given link, the user will see all the generated files on web browser. The output may be downloaded using standard tools such as [wget](https://blog.sleeplessbeastie.eu/2017/02/06/how-to-download-files-recursively/), or others.
 
+## Swagger Open API specification
+
+**Swagger**
+
+swagger.yaml is the OPENAPI specification from this tool. To see how it works, go to [this website](https://editor.swagger.io/?_ga=2.262867658.792161183.1570184470-1127295553.1570184470).
+See [documentation](https://swagger.io/)
+
 ## Video tutorial of usage and installation
 
 **Installation**
 
-[![RESR Installation](https://img.youtube.com/vi/rS6mhLI09cg/0.jpg)](https://www.youtube.com/watch?v=rS6mhLI09cg&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=4&t=0s)
+[![REST Installation](https://img.youtube.com/vi/rS6mhLI09cg/0.jpg)](https://www.youtube.com/watch?v=rS6mhLI09cg&list=PL1oIPhHLHX26SQ14j4_ywcbFBFot2snyh&index=4&t=0s)
+ 
 
 **Usage**
 
