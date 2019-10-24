@@ -37,6 +37,9 @@ When the process of generate code is finished (may take a while, depending on th
 **Swagger**
 
 swagger.yaml is the OPENAPI specification from this tool. To see how it works, go to [this website](https://editor.swagger.io/?_ga=2.262867658.792161183.1570184470-1127295553.1570184470).
+
+The swagger.yaml file is available in `http://localhost:8181/GenerateCode/swagger`
+
 See [documentation](https://swagger.io/)
 
 ## Video tutorial of usage and installation
