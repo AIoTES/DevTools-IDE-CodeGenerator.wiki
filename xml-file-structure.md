@@ -16,7 +16,18 @@ The XML file has an defined structure, following the next tags:
      - **output**: indicate the name of generated file, relative to the output directory. Velocity language may be used to generate dynamically strings. For example: if the user needs to set dynamically the output file name of each class into output directory. For example, to set output file name according  class name: `<output>${class.getIRI().getShortForm()}</output>`. If the file exists then the output will be appended. If the result is either an empty string, or a directory, the application will be skipped.
      - **imports** (optional): indicate the static classes to be imported as Variables.
        - **FullyQualifiedName**: the class name of the class to be added manually into velocity context. In the context, the static class will be accessible through the class name. For example if the user add the class org.semanticweb.owlapi.model.AxiomType, into velocity template can access to it via $AxiomType 
- 
+
+**Note**
+
+The core of this tool, import by default the following classes:
+*  org.semanticweb.owlapi.search.EntitySearcher (static import)
+*  org.semanticweb.owlapi.model.AxiomType (static import)
+*  org.apache.velocity.tools.generic.EscapeTool.EscapeTool() (a instance of this class)
+*  org.semanticweb.owlapi.model.OWLObjectCardinalityRestriction (static import)
+
+So you dont need to add it into the XML coordinator again, if you do it...the tool just replace the default class to the
+ given in XML coordinator.
+Static import means you can access to all the static methods and variables given in the class, 
 
 
 
